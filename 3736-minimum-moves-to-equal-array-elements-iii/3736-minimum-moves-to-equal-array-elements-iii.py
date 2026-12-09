@@ -12,7 +12,7 @@ class Solution(object):
         
         minMoves=0
 
-        for i in range(len(nums)):
-            minMoves+=(mx-nums[i])
+        for i in nums:
+            minMoves+=(mx-i)
         
         return minMoves
