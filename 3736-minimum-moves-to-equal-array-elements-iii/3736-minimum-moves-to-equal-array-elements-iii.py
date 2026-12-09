@@ -4,15 +4,15 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        max=0
+        mx=max(nums)
 
-        for i in range(len(nums)):
-            if nums[i]>max:
-                max=nums[i]
+        # for i in range(len(nums)):
+        #     if nums[i]>max:
+        #         max=nums[i]
         
         minMoves=0
 
         for i in range(len(nums)):
-            minMoves+=(max-nums[i])
+            minMoves+=(mx-nums[i])
         
         return minMoves
